@@ -419,30 +419,31 @@ export default function PromptLibrary() {
             <div>
               <h1 style={{
                 fontFamily: "'Fraunces', serif",
-                fontSize: "clamp(1.5rem, 3.5vw, 2.2rem)",
+                fontSize: "clamp(2rem, 5vw, 3rem)",
                 fontWeight: 600,
-                margin: "0 0 6px",
+                margin: "0 0 10px",
                 color: "#f0ece0",
-                letterSpacing: "-0.025em",
-                lineHeight: 1.1,
+                letterSpacing: "-0.03em",
+                lineHeight: 1.05,
               }}>
-                Fintech Copy{" "}
-                <span style={{ fontStyle: "italic", fontWeight: 300, color: "#6a7a8a" }}>Prompt Library</span>
+                Fintech Copy<br />
+                <span style={{ fontStyle: "italic", fontWeight: 300, color: "#4a5a6a", fontSize: "0.85em" }}>Prompt Library</span>
               </h1>
-              <p style={{ fontSize: 12, color: "#3a5a4a", margin: 0, letterSpacing: "0.04em" }}>
+              <p style={{ fontSize: 13, color: "#3a5a48", margin: 0, letterSpacing: "0.02em", lineHeight: 1.5 }}>
                 25 production-ready prompts · emails, landing pages, social, UX copy, ads &amp; brand
               </p>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
               <span style={{
-                fontSize: 11,
+                fontSize: 12,
                 background: "rgba(59,158,222,0.08)",
                 border: "1px solid rgba(59,158,222,0.2)",
                 color: "#3b9ede",
-                padding: "5px 14px",
+                padding: "6px 16px",
                 borderRadius: 20,
-                letterSpacing: "0.06em",
+                letterSpacing: "0.08em",
                 whiteSpace: "nowrap",
+                fontWeight: 500,
               }}>
                 {filtered.length} / {PROMPTS.length}
               </span>
@@ -534,33 +535,33 @@ export default function PromptLibrary() {
                     {/* Meta */}
                     <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 10, flexWrap: "wrap" }}>
                       <span style={{
-                        fontSize: 9,
-                        letterSpacing: "0.12em",
+                        fontSize: 10,
+                        letterSpacing: "0.14em",
                         textTransform: "uppercase",
                         color: accent,
                         background: bg,
                         border: `1px solid ${border}`,
-                        padding: "2px 8px",
+                        padding: "3px 9px",
                         borderRadius: 3,
                         fontWeight: 500,
                       }}>{p.useCase}</span>
-                      <span style={{ fontSize: 10, color: "#252f3a" }}>·</span>
-                      <span style={{ fontSize: 10, color: "#3a4a58", letterSpacing: "0.04em" }}>{p.platform}</span>
+                      <span style={{ fontSize: 11, color: "#252f3a" }}>·</span>
+                      <span style={{ fontSize: 11, color: "#4a5a6a", letterSpacing: "0.03em" }}>{p.platform}</span>
                     </div>
 
                     {/* Title */}
                     <h3 style={{
                       fontFamily: "'Fraunces', serif",
-                      fontSize: 14.5,
+                      fontSize: 17,
                       fontWeight: 600,
-                      color: "#ddd8cc",
-                      margin: "0 0 3px",
-                      lineHeight: 1.35,
-                      letterSpacing: "-0.01em",
+                      color: "#e4e0d6",
+                      margin: "0 0 5px",
+                      lineHeight: 1.3,
+                      letterSpacing: "-0.02em",
                     }}>{p.title}</h3>
 
                     {/* Tone */}
-                    <p style={{ fontSize: 10.5, color: "#394858", margin: "0 0 10px", fontStyle: "italic" }}>
+                    <p style={{ fontSize: 12, color: "#506070", margin: "0 0 12px", fontStyle: "italic", lineHeight: 1.4 }}>
                       {p.tone}
                     </p>
 
@@ -572,14 +573,14 @@ export default function PromptLibrary() {
                           className="tag-chip"
                           onClick={() => setSearch(t)}
                           style={{
-                            fontSize: 9.5,
-                            color: "#3a5a48",
+                            fontSize: 10.5,
+                            color: "#3a6a50",
                             background: "#080f0b",
                             border: "1px solid #102018",
-                            padding: "2px 7px",
-                            borderRadius: 3,
+                            padding: "3px 9px",
+                            borderRadius: 4,
                             cursor: "pointer",
-                            letterSpacing: "0.04em",
+                            letterSpacing: "0.03em",
                           }}
                         >{t}</span>
                       ))}
@@ -599,10 +600,10 @@ export default function PromptLibrary() {
                       }}
                     >
                       <p style={{
-                        fontSize: 11,
-                        color: isOpen ? "#7a8fa0" : "#4a5a68",
+                        fontSize: 12.5,
+                        color: isOpen ? "#8aaabf" : "#566476",
                         margin: 0,
-                        lineHeight: 1.7,
+                        lineHeight: 1.75,
                         whiteSpace: isOpen ? "pre-wrap" : "nowrap",
                         overflow: isOpen ? "visible" : "hidden",
                         textOverflow: isOpen ? "unset" : "ellipsis",
@@ -612,8 +613,8 @@ export default function PromptLibrary() {
                       </p>
                       {!isOpen && (
                         <p style={{
-                          fontSize: 9.5, color: "#1e3a52", margin: "5px 0 0",
-                          letterSpacing: "0.07em", textTransform: "uppercase",
+                          fontSize: 10, color: "#1e3a52", margin: "6px 0 0",
+                          letterSpacing: "0.08em", textTransform: "uppercase",
                         }}>
                           ↓ read prompt
                         </p>
@@ -627,14 +628,14 @@ export default function PromptLibrary() {
                         onClick={() => copy(p.id, p.prompt)}
                         style={{
                           flex: 1,
-                          fontSize: 10.5,
-                          padding: "7px 0",
+                          fontSize: 12,
+                          padding: "8px 0",
                           background: isCopied ? "#091f12" : "#0b0f16",
                           border: `1px solid ${isCopied ? "#1a5a30" : "#1a2535"}`,
                           color: isCopied ? "#2eca7f" : "#4a5a6a",
                           borderRadius: 5,
                           cursor: "pointer",
-                          letterSpacing: "0.08em",
+                          letterSpacing: "0.07em",
                           fontFamily: "inherit",
                         }}
                       >
@@ -644,14 +645,15 @@ export default function PromptLibrary() {
                         className="toggle-btn"
                         onClick={() => setExpanded(isOpen ? null : p.id)}
                         style={{
-                          fontSize: 12,
-                          padding: "7px 13px",
+                          fontSize: 14,
+                          padding: "8px 14px",
                           background: "#0b0f16",
                           border: "1px solid #1a2535",
                           color: "#2a3a4a",
                           borderRadius: 5,
                           cursor: "pointer",
                           fontFamily: "inherit",
+                          lineHeight: 1,
                         }}
                       >
                         {isOpen ? "↑" : "↓"}
@@ -677,10 +679,10 @@ export default function PromptLibrary() {
         maxWidth: 1000,
         margin: "0 auto",
       }}>
-        <p style={{ fontSize: 10.5, color: "#1e2d3a", margin: 0, letterSpacing: "0.04em" }}>
+        <p style={{ fontSize: 11.5, color: "#2a3a4a", margin: 0, letterSpacing: "0.03em" }}>
           Fintech Prompt Library · {PROMPTS.length} prompts · {USE_CASES.length - 1} use cases
         </p>
-        <p style={{ fontSize: 10.5, color: "#1e2d3a", margin: 0, letterSpacing: "0.04em" }}>
+        <p style={{ fontSize: 11.5, color: "#2a3a4a", margin: 0, letterSpacing: "0.03em" }}>
           click tag to filter · click card to expand
         </p>
       </footer>
@@ -692,8 +694,9 @@ function FilterGroup({ label, options, value, onChange, colors }) {
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
       <span style={{
-        fontSize: 9.5, color: "#2a3a4a", letterSpacing: "0.12em",
-        textTransform: "uppercase", whiteSpace: "nowrap", minWidth: 60,
+        fontSize: 10, color: "#2a3a4a", letterSpacing: "0.14em",
+        textTransform: "uppercase", whiteSpace: "nowrap", minWidth: 68,
+        lineHeight: 1,
       }}>
         {label}:
       </span>
@@ -707,16 +710,17 @@ function FilterGroup({ label, options, value, onChange, colors }) {
               className={`filter-btn${isActive ? " active" : ""}`}
               onClick={() => onChange(o)}
               style={{
-                fontSize: 10.5,
-                padding: "3px 10px",
+                fontSize: 12,
+                padding: "4px 12px",
                 borderRadius: 4,
                 border: `1px solid ${isActive ? (c?.border || "#2a4a6a") : "#111820"}`,
                 background: isActive ? (c?.bg || "#0d1f30") : "transparent",
                 color: isActive ? (c?.accent || "#3b9ede") : "#2a3a4a",
                 cursor: "pointer",
                 fontFamily: "inherit",
-                letterSpacing: "0.04em",
+                letterSpacing: "0.03em",
                 whiteSpace: "nowrap",
+                lineHeight: 1.5,
               }}
             >
               {o}
