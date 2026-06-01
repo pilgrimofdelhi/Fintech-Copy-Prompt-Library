@@ -2,8 +2,6 @@
 
 A searchable, filterable library of 25 production-ready copywriting prompts for fintech and trading brands — covering emails, landing pages, social, UX copy, ads, checkout flows, and brand narrative.
 
-**[Live Demo →](#)** *(add URL after deployment)*
-
 ---
 
 ## What's inside
