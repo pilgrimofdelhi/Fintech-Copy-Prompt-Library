@@ -1,0 +1,58 @@
+.prompt-card {
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.18s;
+}
+.prompt-card:hover {
+  border-color: #1e2d3d !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  transform: translateY(-2px);
+}
+.prompt-card.is-open {
+  transform: none;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.tag-chip {
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.tag-chip:hover {
+  background: #0f2a1e !important;
+  color: #4a9a6a !important;
+  border-color: #1e4a30 !important;
+}
+
+.copy-btn {
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.copy-btn:hover:not(.copied) {
+  background: #0d1f17 !important;
+  border-color: #1e4a30 !important;
+  color: #4aaa6a !important;
+}
+
+.toggle-btn {
+  transition: background 0.15s, color 0.15s;
+}
+.toggle-btn:hover {
+  background: #131b26 !important;
+  color: #6a8aaa !important;
+}
+
+.filter-btn {
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.filter-btn:not(.active):hover {
+  border-color: #253545 !important;
+  color: #6a7a8a !important;
+}
+
+.prompt-box {
+  transition: border-color 0.15s;
+}
+.prompt-box:hover {
+  border-color: #253545 !important;
+}
+
+.search-input:focus {
+  border-color: #2a4a6a !important;
+  box-shadow: 0 0 0 3px rgba(59, 158, 222, 0.08);
+}
